@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Solfeo 3º EE</string>
+    <string name="hero_kicker">3.º ENSEÑANZAS ELEMENTALES · DECRETO 60/2007</string>
+    <string name="hero_title">Conservatorio Profesional de Música de Palencia</string>
+    <string name="hero_subtitle">Lectura rítmico-melódica, entonación y dictado · Catálogo integral</string>
+
+    <string name="nav_repertoire">Repertorio</string>
+    <string name="nav_exam">Modo Examen</string>
+    <string name="nav_progress">Progreso</string>
+
+    <string name="search_placeholder">Buscar obra, compositor, tonalidad o n.º…</string>
+    <string name="filter_meter_label">Compás</string>
+    <string name="filter_clef_label">Clave</string>
+    <string name="filter_period_label">Época y estilo</string>
+    <string name="filter_status_label">Estado y favoritos</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_all_fem">Todas</string>
+    <string name="filter_favorites_only">Solo favoritos</string>
+    <string name="filter_pending">Pendientes</string>
+    <string name="filter_completed">Completados</string>
+    <string name="period_baroque">Barroco</string>
+    <string name="period_classical">Clasicismo</string>
+    <string name="period_romantic">Romanticismo</string>
+    <string name="period_traditional">Tradicional Español</string>
+
+    <string name="results_count_format">%1$d de %2$d ejercicios</string>
+    <string name="empty_filter_title">Sin ejercicios con estos filtros</string>
+    <string name="empty_filter_hint">Prueba a ajustar la búsqueda o restablece los filtros para ver los %1$d ejercicios del catálogo.</string>
+    <string name="action_reset_filters">Mostrar todos</string>
+
+    <string name="clef_treble">Clave de Sol</string>
+    <string name="clef_bass">Clave de Fa en 4.ª</string>
+    <string name="measures_count_format">%1$d compases</string>
+    <string name="form_prefix">Forma %1$s</string>
+
+    <string name="action_back">Volver al repertorio</string>
+    <string name="action_print">Imprimir partitura</string>
+    <string name="action_play">Reproducir</string>
+    <string name="action_stop">Detener</string>
+    <string name="action_tonic">Tónica</string>
+    <string name="action_reset_tempo">Tempo original</string>
+    <string name="action_mark_completed">Marcar completado</string>
+    <string name="action_completed_badge">Completado</string>
+    <string name="action_load_logo">Cargar logo</string>
+    <string name="action_replace_logo">Cambiar logotipo del centro</string>
+    <string name="action_reset_logo">Restablecer escudo</string>
+
+    <string name="mode_melody_harmony">Melodía + Armonía</string>
+    <string name="mode_harmony_only">Solo Armonía</string>
+    <string name="label_instrument">Instrumento principal</string>
+    <string name="label_metronome">Metrónomo (claqueta)</string>
+    <string name="label_tempo">Tempo</string>
+    <string name="label_show_harmony">Cifrado armónico</string>
+    <string name="label_show_note_names">Nombre de notas</string>
+    <string name="label_pedal_hint">Pulsa cualquier compás de la partitura para estudiar desde ese punto</string>
+
+    <string name="status_loading_sf">Cargando instrumentos reales (FluidR3_GM)…</string>
+    <string name="status_sf_ready">Muestras reales · FluidR3_GM</string>
+    <string name="status_sf_fallback">Motor acústico local con reverberación</string>
+    <string name="status_tonic_ref">Referencia tonal: %1$s</string>
+    <string name="status_count_in">Preparación: %1$d de %2$d</string>
+    <string name="status_playing_measure">Compás %1$d de %2$d · Sección %3$s</string>
+    <string name="status_ready">Listo para entonar · Referencia tonal y preparación sincronizadas</string>
+    <string name="status_harmony_only_banner">Modo entonación activa: melodía silenciada, solo acompañamiento armónico</string>
+
+    <string name="exam_title">Modo Examen Auditivo</string>
+    <string name="exam_subtitle">Escucha fragmentos ocultos de 4 compases del catálogo (máximo 3 escuchas) e identifica su armonía o su ritmo.</string>
+    <string name="exam_type_mixed">Mixto (Armonía y Ritmo)</string>
+    <string name="exam_type_harmony">Identificación armónica</string>
+    <string name="exam_type_rhythm">Identificación rítmica</string>
+    <string name="exam_start">Comenzar examen</string>
+    <string name="exam_listen">Escuchar fragmento</string>
+    <string name="exam_listens_left">%1$d de 3 escuchas disponibles</string>
+    <string name="exam_no_listens_left">Sin escuchas restantes · Selecciona tu respuesta</string>
+    <string name="exam_reveal_score">Revelar partitura original</string>
+    <string name="exam_hide_score">Ocultar partitura</string>
+    <string name="exam_replay_revealed">Escuchar viendo la partitura</string>
+    <string name="exam_next_question">Siguiente pregunta</string>
+    <string name="exam_finish">Ver calificación final</string>
+    <string name="exam_new">Nuevo examen</string>
+    <string name="exam_hidden_score_label">Partitura oculta durante la audición</string>
+
+    <string name="progress_title">Tablero de Progreso</string>
+    <string name="progress_by_meter">Desglose por compás</string>
+    <string name="progress_daily_chart">Actividad diaria (ejercicios y exámenes)</string>
+    <string name="progress_logo_section">Identidad visual del centro</string>
+    <string name="progress_logo_hint">Carga el logotipo oficial del Conservatorio Profesional de Música de Palencia para mostrarlo en la cabecera y en las partituras impresas.</string>
+
+    <string name="cd_conservatory_hero">Conservatorio Profesional de Música de Palencia</string>
+    <string name="cd_open_exercise">Abrir ejercicio %1$s</string>
+    <string name="cd_play_pause">Iniciar o detener la reproducción musical</string>
+    <string name="cd_play_tonic">Escuchar acorde de tónica y nota inicial</string>
+    <string name="cd_print_score">Imprimir partitura en formato limpio</string>
+    <string name="cd_favorite_toggle">Marcar o desmarcar como favorito</string>
+    <string name="cd_completed_toggle">Marcar o desmarcar como completado</string>
+    <string name="cd_center_logo">Logotipo del Conservatorio Profesional de Música de Palencia</string>
+</resources>

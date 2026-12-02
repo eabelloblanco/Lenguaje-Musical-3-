@@ -1,0 +1,6 @@
+{
+  "name": "Solfeo 3º EE",
+  "description": "Aplicación de lectura rítmico-melódica y entonación para 3.º de Enseñanzas Elementales (CPM Palencia · Decreto 60/2007), con repertorio clásico y tradicional español, partituras interactivas y motor polifónico de instrumentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
